@@ -1,0 +1,2 @@
+[console_scripts]
+cdb-ssrf-proxy = cyberdudebivash_ssrf_filter.secure_proxy:main

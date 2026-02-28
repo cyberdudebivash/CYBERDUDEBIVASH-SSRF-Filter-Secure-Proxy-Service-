@@ -1,0 +1,12 @@
+setup.py
+cyberdudebivash_ssrf_filter/__init__.py
+cyberdudebivash_ssrf_filter/secure_proxy.py
+cyberdudebivash_ssrf_filter/ssrf_filter.py
+cyberdudebivash_ssrf_filter/utils.py
+cyberdudebivash_ssrf_filter.egg-info/PKG-INFO
+cyberdudebivash_ssrf_filter.egg-info/SOURCES.txt
+cyberdudebivash_ssrf_filter.egg-info/dependency_links.txt
+cyberdudebivash_ssrf_filter.egg-info/entry_points.txt
+cyberdudebivash_ssrf_filter.egg-info/requires.txt
+cyberdudebivash_ssrf_filter.egg-info/top_level.txt
+tests/test_ssrf_filter.py

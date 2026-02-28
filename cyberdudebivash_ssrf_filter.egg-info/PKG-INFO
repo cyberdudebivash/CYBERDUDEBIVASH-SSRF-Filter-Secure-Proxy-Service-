@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: cyberdudebivash-ssrf-filter
+Version: 1.0.0
+Summary: Premium SSRF Filter + Secure Proxy Service
+Author: Bivash Kumar (CyberDudeBivash)
+License: MIT
+Requires-Dist: requests>=2.32.0
+Requires-Dist: pyyaml>=6.0.1
+Dynamic: author
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary
